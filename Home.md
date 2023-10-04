@@ -3,7 +3,7 @@ Inhaltsverzeichnis
 
 1.1.  [Einstellung „Mehrere Bewerter_innen“](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__495_1913572327)
 
-1.2.  [Einstellung “Feedbacks erst nach Bewertung archivieren”](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__497_1913572327
+1.2.  [Einstellung “Feedbacks erst nach Bewertung archivieren”](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__497_1913572327)
 
 1.3.  [Eigenständigkeitserklärung](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__499_1913572327)
 
@@ -24,6 +24,7 @@ Inhaltsverzeichnis
 2.3.  [Zeitstempel von Dateien](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__513_1913572327)
 
 2.4.  [Globale Einstellungen des Plugins](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__515_1913572327)
+
 2.5.  [Plugin Tabellen der Moodle Datenbank](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__517_1913572327)
 
 2.5.1.  [Tabelle assignsubmission_filero](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__519_1913572327)
@@ -31,21 +32,6 @@ Inhaltsverzeichnis
 2.5.2.  [Tabelle assignsubmission_file](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__521_1913572327)
 
 2.6.  [Copyright und Lizenz](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__523_1913572327)
-
-2.7.  [Notizen zur Entwicklung des Plugins](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__525_1913572327)
-
-2.7.1.  [Vertragsgegenstand Entwickler](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__527_1913572327)
-
-
-2.7.2.  DHBW Projekt "DMS - Abgabe Bachelorarbeiten (DiPa)" Projektbeschreibung:
-
-2.7.3.  [Anforderungsprofil und Umsetzung](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__531_1913572327)
-
-2.7.3.1.  [Anforderung DHBW ab 2. Juni 2023](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__533_1913572327)
-
-2.7.3.2.  [Anforderung der DHBW ab 7. Juli 2023](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__535_1913572327)
-
-2.7.3.3.  [Anforderung der DHBW ab 21. Juli 2023](https://github.com/HarryBleckert/filero/wiki/_new#__RefHeading__537_1913572327)
 
 
 1.   Beschreibung des FILERO Plugins
